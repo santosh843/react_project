@@ -1,12 +1,41 @@
-# React + Vite
+# Sai Santosh — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio built with React and Vite to introduce my software engineering background, technical skills, and selected projects.
 
-Currently, two official plugins are available:
+## Focus
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Python backend development and REST APIs
+- AWS cloud services and event-driven workflows
+- Data engineering, ETL, SQL, and PySpark
+- Automated testing and CI/CD practices
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+React · Vite · JavaScript · Tailwind CSS · Framer Motion
+
+## Run Locally
+
+```bash
+git clone https://github.com/santosh843/react_project.git
+cd react_project
+npm install
+npm run dev
+```
+
+Open the local URL printed by Vite.
+
+## Build
+
+```bash
+npm run build
+npm run preview
+```
+
+## Project Status
+
+This portfolio is actively being improved. Project cards distinguish existing work from projects that are still in development. Features and deployments will only be marked complete after they have been implemented and tested.
+
+## Connect
+
+- GitHub: https://github.com/santosh843
+- LinkedIn: https://www.linkedin.com/in/sai-santosh-bankuru-9713a9169/
