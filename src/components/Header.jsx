@@ -1,41 +1,19 @@
-// src/components/Header.jsx
 import React from "react";
 
 function Header() {
   return (
-    <header className="bg-gray-900 text-white shadow-md sticky top-0 z-50">
-      <div className="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
-        {/* Branding */}
-        <h1 className="text-2xl font-bold text-teal-400">My Portfolio</h1>
-
-        {/* Navigation */}
-        <nav>
-          <ul className="flex space-x-6 text-gray-200 font-medium">
-            <li>
-              <a href="#about" className="hover:text-teal-400 transition">
-                About Me
-              </a>
-            </li>
-            <li>
-              <a href="#projects" className="hover:text-teal-400 transition">
-                Projects
-              </a>
-            </li>
-            <li>
-              <a href="#education" className="hover:text-teal-400 transition">
-                Education
-              </a>
-            </li>
-            <li>
-              <a href="#skills" className="hover:text-teal-400 transition">
-                Skills
-              </a>
-            </li>
-            <li>
-              <a href="#contact" className="hover:text-teal-400 transition">
-                Contact
-              </a>
-            </li>
+    <header className="sticky top-0 z-50 border-b border-gray-800 bg-gray-950/95 text-white shadow-lg backdrop-blur">
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-4">
+        <a href="#top" className="text-xl font-bold tracking-tight">
+          Sai Santosh<span className="text-teal-400">.</span>
+        </a>
+        <nav aria-label="Main navigation">
+          <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium text-gray-300">
+            {["About", "Projects", "Education", "Skills", "Contact"].map((item) => (
+              <li key={item}>
+                <a href={`#${item.toLowerCase()}`} className="transition hover:text-teal-300">{item}</a>
+              </li>
+            ))}
           </ul>
         </nav>
       </div>
